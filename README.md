@@ -1,3 +1,5 @@
+> **Archived.** Early prototype of the browser groovebox. Development continues in [ibisynth-groovebox](https://github.com/claytonbrgsdev/ibisynth-groovebox).
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
